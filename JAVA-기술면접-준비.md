@@ -59,5 +59,17 @@ Overriding(오버라이딩)
 ```
 Web Server
 - Web Client(웹 브라우저)에게 컨텐츠를 제공하는 서버
-- 정적인 HTML이나 jpeg, gif 같은 이미지를 HTTP 프로토콜을 통해
+- 정적인 HTML이나 jpeg, gif 같은 이미지를 HTTP 프로토콜을 통해 웹브라우저에게 전송하는 역할
+- 웹서버의 종류: apache, IIS(Internet, Information Services 등)
+
+WAS(Web Application Server)
+- Server 단에서 Web Application이 동작할 수 있도록 지원함
+- 웹서버와의 차이점: 웹서버는 정적인 컨텐츠를 지원, WAS는 동적인 컨텐츠를 지원
+- Container(컨테이너)라고도 하며, 초창기에는 CGI(Common GateWay Interface)가 많이 사용되었으며 그 후에 ASP, PHP,
+  Servlet, JSP, ASP.net 등으로 발전됨
+- 서블릿/jsp에 포함된 자바코드를 컴파일하여 html을 생성하여 클라이언트로 전송함
+-  WAS의 종류: tomcat, jeus, WebLogic, IBM Websphere,JBOSS 등
+- Servlet: 서버에서 실행되는 자바 프로그램, Servlet Container가 이해할 수 있게 구성된 순수
+           자바 코드로만 이루어진 것(HTML in JAVA)
+- JSP(Java Server Pages) : HTML을 기반으로 JAVA 코드를 블록화하여 삽입한 것 (JAVA in HTML)
 ```
